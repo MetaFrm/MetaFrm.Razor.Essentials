@@ -1,0 +1,50 @@
+<Solution>
+  <Folder Name="/.github/" />
+  <Folder Name="/.github/workflows/">
+    <File Path=".github/workflows/build_10.0.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <File Path="src/Alignment.cs" />
+    <File Path="src/CardControl.razor.cs" />
+    <File Path="src/CardWindowStatus.cs" />
+    <File Path="src/ColumnDefinitions.cs" />
+    <File Path="src/CommandControl.razor.cs" />
+    <File Path="src/DataGridControl.razor.cs" />
+    <File Path="src/DictionaryControl.razor.cs" />
+    <File Path="src/Extensions.cs" />
+    <File Path="src/FieldControl.razor.cs" />
+    <File Path="src/ModalControl.razor.cs" />
+    <File Path="src/SearchControl.razor.cs" />
+    <File Path="src/SearchControlAlignment.cs" />
+    <File Path="src/SortDirection.cs" />
+    <File Path="src/TitleControl.razor.cs" />
+    <File Path="src/Tooltip.razor.cs" />
+  </Folder>
+  <Folder Name="/src/ComponentModel/" />
+  <Folder Name="/src/ComponentModel/DataAnnotations/">
+    <File Path="src/ComponentModel/DataAnnotations/AllowedValuesAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/Base64StringAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/CompareAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/DeniedValuesAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/EmailAddressAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/FileExtensionsAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/LengthAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/MaxLengthAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/MinLengthAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/PhoneAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/RangeAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/RegularExpressionAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/RequiredAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/StringLengthAttribute.cs" />
+    <File Path="src/ComponentModel/DataAnnotations/UrlAttribute.cs" />
+  </Folder>
+  <Folder Name="/src/Localization/">
+    <File Path="src/Localization/LocalizationManager.cs" />
+  </Folder>
+  <Folder Name="/솔루션 항목/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="net10/MetaFrm.Razor.Essentials(net10.0).csproj" />
+</Solution>
