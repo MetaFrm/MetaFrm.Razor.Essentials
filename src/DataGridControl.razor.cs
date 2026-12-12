@@ -655,7 +655,17 @@ namespace MetaFrm.Razor.Essentials
         {
             if (this.JSRuntime != null && this.PagingEnabled)
             {
-                System.Drawing.Size browserDimension = await this.JSRuntime.InvokeAsync<System.Drawing.Size>("getDimensions", null);
+                System.Drawing.Size browserDimension;
+
+                try
+                {
+                    browserDimension = await this.JSRuntime.InvokeAsync<System.Drawing.Size>("getDimensions", null);
+                }
+                catch (Exception ex)
+                {
+                    Factory.Logger.Error(ex, "Error while DataGridControl.SetPagingSize()");
+                    return;
+                }
 
                 if (Factory.Platform == Maui.Devices.DevicePlatform.Android)
                 {

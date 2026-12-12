@@ -59,8 +59,15 @@ namespace MetaFrm.Razor.Essentials
         #region Event
         private async Task BackAsync()
         {
-            if (this.JSRuntime != null)
-                await this.JSRuntime.InvokeVoidAsync("history.back");
+            try
+            {
+                if (this.JSRuntime != null)
+                    await this.JSRuntime.InvokeVoidAsync("history.back");
+            }
+            catch (Exception ex)
+            {
+                Factory.Logger.Error(ex, "Error while TitleControl.BackAsync()");
+            }
         }
         #endregion
     }
